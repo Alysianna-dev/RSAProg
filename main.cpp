@@ -9,7 +9,6 @@ void calcEulTot(int, int, int&);
 bool isPrime(int);
 int gcd(int, int);
 int xGCD(int, int, int &, int &);
-int eea(int, int);
 void swap (int &a, int &b);
 
 int main()
@@ -131,24 +130,4 @@ void swap (int &a, int &b)
     temp = a;
     a = b;
     b = temp;
-}
-
-int eea(int a, int b)
-{
-    if (b>a)
-        swap(a, b);
-
-    while (b != 0)
-    {
-        int n, r;
-        n = a/b;
-        r = a%b;
-
-        cout << a << " = " << b << " * " << n << " + " << r << endl;
-
-        a = b;
-        b = r;
-    }
-
-    return a;
 }
